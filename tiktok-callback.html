@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<title>Publicador TCG — conectando TikTok</title>
+</head>
+<body>
+  <p>Conectando... pode fechar esta aba se ela não fechar sozinha.</p>
+  <script>
+    // Repassa code/state que o TikTok mandou pra cá direto pro app local,
+    // já que o TikTok não aceita redirect_uri em localhost.
+    window.location.replace('http://localhost:4174/api/auth/tiktok/callback' + window.location.search);
+  </script>
+</body>
+</html>
